@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sql-server": {
+      "command": "node",
+      "args": ["d:\\mcp\\sql-client\\dist\\index.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}
